@@ -662,5 +662,28 @@
             "512x512",
             "1200x630"
         ]
+    },
+    {
+        "sites": [
+            {
+                "name": "I Love Web Games",
+                "url": "https://ilovewebgames.com/"
+            }
+        ],
+        "formats": [
+            "iframe"
+        ],
+        "integration": null,
+        "backlink": null,
+        "platforms": [
+            {
+                "type": "pc",
+                "mandatory": true
+            },
+            {
+                "type": "mobile",
+                "mandatory": false
+            }
+        ]
     }
 ]
