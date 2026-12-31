@@ -685,5 +685,29 @@
                 "mandatory": false
             }
         ]
+    },
+    {
+        "sites": [
+            {
+                "name": "MuchGems",
+                "url": "https://muchgems.com/"
+            }
+        ],
+        "formats": [
+            "link"
+        ],
+        "integration": null,
+        "backlink": null,
+        "outboundLinks": "allowed",
+        "platforms": [
+            {
+                "type": "pc",
+                "mandatory": false
+            },
+            {
+                "type": "mobile",
+                "mandatory": false
+            }
+        ]
     }
 ]
