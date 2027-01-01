@@ -709,5 +709,16 @@
                 "mandatory": false
             }
         ]
+    },
+    {
+        "sites": [
+            {
+                "name": "FindGames",
+                "url": "https://findgames.co.uk/"
+            }
+        ],
+        "formats": [
+            "link"
+        ]
     }
 ]
